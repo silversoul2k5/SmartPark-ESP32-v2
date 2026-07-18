@@ -1,0 +1,5 @@
+# Firebase / Google Cloud
+*.json
+
+# Ignore IDE and OS files
+.DS_Store
